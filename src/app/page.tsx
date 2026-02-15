@@ -101,7 +101,7 @@ export default function PublicMenuPage() {
     const dateFormatted = format(selectedDate, 'd MMMM yyyy', { locale: tr });
 
     return (
-        <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
+        <div className="min-h-screen bg-white">
             {/* Header */}
             <header className="bg-white border-b border-gray-100 sticky top-0 z-30">
                 <div className="max-w-5xl mx-auto px-4 py-4">
@@ -154,12 +154,12 @@ export default function PublicMenuPage() {
                                 key={day.toISOString()}
                                 onClick={() => setSelectedDate(day)}
                                 className={`flex flex-col items-center justify-center w-11 h-14 sm:w-12 sm:h-16 rounded-xl text-xs font-medium transition-all duration-200 ${isSelected
-                                        ? 'bg-brand-600 text-white shadow-md shadow-brand-200 scale-105'
-                                        : isCurrentDay
-                                            ? 'bg-brand-50 text-brand-700 border border-brand-200'
-                                            : hasMenu
-                                                ? 'bg-white text-gray-700 border border-gray-200 hover:border-brand-300'
-                                                : 'bg-gray-50 text-gray-400 border border-gray-100'
+                                    ? 'bg-brand-600 text-white shadow-md shadow-brand-200 scale-105'
+                                    : isCurrentDay
+                                        ? 'bg-brand-50 text-brand-700 border border-brand-200'
+                                        : hasMenu
+                                            ? 'bg-white text-gray-700 border border-gray-200 hover:border-brand-300'
+                                            : 'bg-gray-50 text-gray-400 border border-gray-100'
                                     }`}
                             >
                                 <span className="uppercase text-[10px] sm:text-xs">{dayShort}</span>

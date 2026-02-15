@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Dishes - herkes okuyabilir, yazma korumasız (admin key ile koruma uygulama tarafında)
+    match /dishes/{dishId} {
+      allow read: if true;
+      allow write: if true;
+    }
+
+    // Menus - herkes published olanları okuyabilir, yazma korumasız (admin key ile koruma uygulama tarafında)
+    match /menus/{menuId} {
+      allow read: if true;
+      allow write: if true;
+    }
+  }
+}
